@@ -1,0 +1,4 @@
+/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/firmware.elf.dir
+/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/run.dir
+/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/edit_cache.dir
+/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,111 @@
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+FLASH            0x0000000080000000 0x0000000000200000 xr
+RAM              0x0000000080200000 0x0000000000200000 rw
+*default*        0x0000000000000000 0xffffffffffffffff
+
+Linker script and memory map
+
+LOAD CMakeFiles/firmware.elf.dir/startup/crt0.s.obj
+LOAD CMakeFiles/firmware.elf.dir/src/main.c.obj
+LOAD CMakeFiles/firmware.elf.dir/src/trace.c.obj
+LOAD CMakeFiles/firmware.elf.dir/src/trace_buffer.c.obj
+LOAD CMakeFiles/firmware.elf.dir/src/uart_logger.c.obj
+LOAD CMakeFiles/firmware.elf.dir/src/rtos_lite.c.obj
+
+.text           0x0000000080000000      0x466
+ *(.text.init)
+ .text.init     0x0000000080000000       0x28 CMakeFiles/firmware.elf.dir/startup/crt0.s.obj
+                0x0000000080000000                _start
+ *(.text*)
+ .text          0x0000000080000028        0x0 CMakeFiles/firmware.elf.dir/startup/crt0.s.obj
+ .text          0x0000000080000028        0x0 CMakeFiles/firmware.elf.dir/src/main.c.obj
+ .text.startup  0x0000000080000028       0x2e CMakeFiles/firmware.elf.dir/src/main.c.obj
+                0x0000000080000028                main
+ .text          0x0000000080000056       0x5e CMakeFiles/firmware.elf.dir/src/trace.c.obj
+                0x0000000080000056                trace_emit
+                0x000000008000008a                trace_flush_uart
+                0x00000000800000aa                trace_set_task
+ .text          0x00000000800000b4      0x204 CMakeFiles/firmware.elf.dir/src/trace_buffer.c.obj
+                0x00000000800000b4                trace_buffer_init
+                0x00000000800000c6                trace_buffer_push
+                0x00000000800001c8                trace_buffer_pop
+ .text          0x00000000800002b8      0x192 CMakeFiles/firmware.elf.dir/src/uart_logger.c.obj
+                0x0000000080000322                uart_init
+                0x0000000080000348                uart_log_info
+                0x00000000800003a4                uart_log_trace
+ .text          0x000000008000044a       0x1c CMakeFiles/firmware.elf.dir/src/rtos_lite.c.obj
+                0x000000008000044a                rtos_task_switch
+                0x0000000080000460                rtos_start
+
+.rodata         0x0000000080000468       0x41
+ *(.rodata*)
+ .rodata.str1.4
+                0x0000000080000468       0x18 CMakeFiles/firmware.elf.dir/src/main.c.obj
+ .rodata.str1.4
+                0x0000000080000480       0x29 CMakeFiles/firmware.elf.dir/src/uart_logger.c.obj
+
+.rela.dyn       0x00000000800004ac        0x0
+ .rela.text.init
+                0x00000000800004ac        0x0 CMakeFiles/firmware.elf.dir/startup/crt0.s.obj
+
+.data           0x0000000080200000        0x0
+                0x0000000080200000                _data_start = .
+ *(.data*)
+ .data          0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/startup/crt0.s.obj
+ .data          0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/main.c.obj
+ .data          0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/trace.c.obj
+ .data          0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/trace_buffer.c.obj
+ .data          0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/uart_logger.c.obj
+ .data          0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/rtos_lite.c.obj
+                0x0000000080200000                _data_end = .
+
+.bss            0x0000000080200000        0x0
+                0x0000000080200000                _bss_start = .
+ *(.bss*)
+ .bss           0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/startup/crt0.s.obj
+ .bss           0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/main.c.obj
+ .bss           0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/trace.c.obj
+ .bss           0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/trace_buffer.c.obj
+ .bss           0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/uart_logger.c.obj
+ .bss           0x0000000080200000        0x0 CMakeFiles/firmware.elf.dir/src/rtos_lite.c.obj
+ *(COMMON)
+                0x0000000080200000                _bss_end = .
+
+.sbss           0x0000000080200000        0x2
+ .sbss          0x0000000080200000        0x2 CMakeFiles/firmware.elf.dir/src/trace.c.obj
+
+.trace_buffer   0x0000000080200010      0xe08
+                0x0000000080200010                _trace_start = .
+ *(.trace_buffer)
+ .trace_buffer  0x0000000080200010      0xe08 CMakeFiles/firmware.elf.dir/src/trace_buffer.c.obj
+                0x0000000080200e18                _trace_end = .
+
+.stack          0x0000000000000000        0x0
+                0x0000000080400000                _stack_top = (ORIGIN (RAM) + LENGTH (RAM))
+OUTPUT(firmware.elf elf32-littleriscv)
+
+.riscv.attributes
+                0x0000000000000000       0x2f
+ .riscv.attributes
+                0x0000000000000000       0x29 CMakeFiles/firmware.elf.dir/startup/crt0.s.obj
+ .riscv.attributes
+                0x0000000000000029       0x2b CMakeFiles/firmware.elf.dir/src/main.c.obj
+ .riscv.attributes
+                0x0000000000000054       0x2f CMakeFiles/firmware.elf.dir/src/trace.c.obj
+ .riscv.attributes
+                0x0000000000000083       0x2b CMakeFiles/firmware.elf.dir/src/trace_buffer.c.obj
+ .riscv.attributes
+                0x00000000000000ae       0x2b CMakeFiles/firmware.elf.dir/src/uart_logger.c.obj
+ .riscv.attributes
+                0x00000000000000d9       0x2b CMakeFiles/firmware.elf.dir/src/rtos_lite.c.obj
+
+.comment        0x0000000000000000        0xf
+ .comment       0x0000000000000000        0xf CMakeFiles/firmware.elf.dir/src/main.c.obj
+                                         0x10 (size before relaxing)
+ .comment       0x000000000000000f       0x10 CMakeFiles/firmware.elf.dir/src/trace.c.obj
+ .comment       0x000000000000000f       0x10 CMakeFiles/firmware.elf.dir/src/trace_buffer.c.obj
+ .comment       0x000000000000000f       0x10 CMakeFiles/firmware.elf.dir/src/uart_logger.c.obj
+ .comment       0x000000000000000f       0x10 CMakeFiles/firmware.elf.dir/src/rtos_lite.c.obj

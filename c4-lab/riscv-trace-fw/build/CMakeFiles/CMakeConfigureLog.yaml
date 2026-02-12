@@ -1,0 +1,192 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineSystem.cmake:200 (message)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      The target system is: Generic -  - riscv
+      The host system is: Linux - 5.4.0-170-generic - x86_64
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCCompiler.cmake:123 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler: /opt/riscv/bin/riscv64-unknown-elf-gcc 
+      Build flags: -march=rv32imac;-mabi=ilp32
+      Id flags:  
+      
+      The output was:
+      0
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "a.out"
+      
+      The C compiler identification is GNU, found in:
+        /local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/3.31.4/CompilerIdC/a.out
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerId.cmake:1237 (message)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineASMCompiler.cmake:135 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      riscv64-unknown-elf-gcc () 12.2.0
+      Copyright (C) 2022 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:74 (try_compile)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/CMakeScratch/TryCompile-nKK9ux"
+      binary: "/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/CMakeScratch/TryCompile-nKK9ux"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "-march=rv32imac -mabi=ilp32"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: "-march=rv32imac -mabi=ilp32"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: '/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/CMakeScratch/TryCompile-nKK9ux'
+        
+        Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d4f0b/fast
+        /usr/bin/make  -f CMakeFiles/cmTC_d4f0b.dir/build.make CMakeFiles/cmTC_d4f0b.dir/build
+        make[1]: Entering directory '/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/CMakeScratch/TryCompile-nKK9ux'
+        Building C object CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj
+        /opt/riscv/bin/riscv64-unknown-elf-gcc   -march=rv32imac -mabi=ilp32    -v -o CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj -c /usr/local/share/cmake-3.31/Modules/CMakeCCompilerABI.c
+        Using built-in specs.
+        COLLECT_GCC=/opt/riscv/bin/riscv64-unknown-elf-gcc
+        Target: riscv64-unknown-elf
+        Configured with: /local/gpadmalatha/riscv-gnu-toolchain/gcc/configure --target=riscv64-unknown-elf --prefix=/opt/riscv --disable-shared --disable-threads --enable-languages=c,c++ --with-pkgversion= --with-system-zlib --enable-tls --with-newlib --with-sysroot=/opt/riscv/riscv64-unknown-elf --with-native-system-header-dir=/include --disable-libmudflap --disable-libssp --disable-libquadmath --disable-libgomp --disable-nls --disable-tm-clone-registry --src=/local/gpadmalatha/riscv-gnu-toolchain/gcc --enable-multilib --with-abi=lp64d --with-arch=rv64imafdc --with-tune=rocket --with-isa-spec=2.2 'CFLAGS_FOR_TARGET=-Os   -mcmodel=medlow' 'CXXFLAGS_FOR_TARGET=-Os   -mcmodel=medlow'
+        Thread model: single
+        Supported LTO compression algorithms: zlib zstd
+        gcc version 12.2.0 () 
+        COLLECT_GCC_OPTIONS='-march=rv32imac' '-mabi=ilp32' '-v' '-o' 'CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=rocket' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_d4f0b.dir/'
+         /opt/riscv/libexec/gcc/riscv64-unknown-elf/12.2.0/cc1 -quiet -v -imultilib rv32imac/ilp32 /usr/local/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_d4f0b.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imac -mabi=ilp32 -mtune=rocket -misa-spec=2.2 -march=rv32imac -version -o /tmp/ccHGb6uf.s
+        GNU C17 () version 12.2.0 (riscv64-unknown-elf)
+        	compiled by GNU C version 9.4.0, GMP version 6.2.0, MPFR version 4.0.2, MPC version 1.1.0, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        ignoring nonexistent directory "/opt/riscv/riscv64-unknown-elf/usr/local/include"
+        ignoring duplicate directory "/opt/riscv/riscv64-unknown-elf/include"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include
+         /opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include-fixed
+         /opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/include
+        End of search list.
+        GNU C17 () version 12.2.0 (riscv64-unknown-elf)
+        	compiled by GNU C version 9.4.0, GMP version 6.2.0, MPFR version 4.0.2, MPC version 1.1.0, isl version none
+        GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072
+        Compiler executable checksum: 86c45f6b9e7750ad4795de034b189706
+        COLLECT_GCC_OPTIONS='-march=rv32imac' '-mabi=ilp32' '-v' '-o' 'CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=rocket' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_d4f0b.dir/'
+         /opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/bin/as -v --traditional-format -march=rv32imac -march=rv32imac -mabi=ilp32 -misa-spec=2.2 -o CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj /tmp/ccHGb6uf.s
+        GNU assembler version 2.39 (riscv64-unknown-elf) using BFD version (GNU Binutils) 2.39
+        COMPILER_PATH=/opt/riscv/libexec/gcc/riscv64-unknown-elf/12.2.0/:/opt/riscv/libexec/gcc/riscv64-unknown-elf/12.2.0/:/opt/riscv/libexec/gcc/riscv64-unknown-elf/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/:/opt/riscv/lib/gcc/riscv64-unknown-elf/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/bin/
+        LIBRARY_PATH=/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/rv32imac/ilp32/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32/:/opt/riscv/riscv64-unknown-elf/lib/rv32imac/ilp32/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/lib/:/opt/riscv/riscv64-unknown-elf/lib/
+        COLLECT_GCC_OPTIONS='-march=rv32imac' '-mabi=ilp32' '-v' '-o' 'CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=rocket' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.'
+        Linking C static library libcmTC_d4f0b.a
+        /usr/local/bin/cmake -P CMakeFiles/cmTC_d4f0b.dir/cmake_clean_target.cmake
+        /usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d4f0b.dir/link.txt --verbose=1
+        /opt/riscv/bin/riscv64-unknown-elf-ar qc libcmTC_d4f0b.a CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj
+        /opt/riscv/bin/riscv64-unknown-elf-ranlib libcmTC_d4f0b.a
+        make[1]: Leaving directory '/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/CMakeScratch/TryCompile-nKK9ux'
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:182 (message)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include]
+          add: [/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include-fixed]
+          add: [/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/include]
+        end of search list found
+        collapse include dir [/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include] ==> [/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include]
+        collapse include dir [/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include-fixed] ==> [/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include-fixed]
+        collapse include dir [/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/include] ==> [/opt/riscv/riscv64-unknown-elf/include]
+        implicit include dirs: [/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include;/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include-fixed;/opt/riscv/riscv64-unknown-elf/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake-3.31/Modules/CMakeDetermineCompilerABI.cmake:218 (message)"
+      - "/usr/local/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:3 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(\\.[a-z]+)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(\\.[a-z]+)?))("|,| |$)]
+        ignore line: [Change Dir: '/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/CMakeScratch/TryCompile-nKK9ux']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/local/bin/cmake -E env VERBOSE=1 /usr/bin/make -f Makefile cmTC_d4f0b/fast]
+        ignore line: [/usr/bin/make  -f CMakeFiles/cmTC_d4f0b.dir/build.make CMakeFiles/cmTC_d4f0b.dir/build]
+        ignore line: [make[1]: Entering directory '/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/CMakeScratch/TryCompile-nKK9ux']
+        ignore line: [Building C object CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/opt/riscv/bin/riscv64-unknown-elf-gcc   -march=rv32imac -mabi=ilp32    -v -o CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj -c /usr/local/share/cmake-3.31/Modules/CMakeCCompilerABI.c]
+        ignore line: [Using built-in specs.]
+        ignore line: [COLLECT_GCC=/opt/riscv/bin/riscv64-unknown-elf-gcc]
+        ignore line: [Target: riscv64-unknown-elf]
+        ignore line: [Configured with: /local/gpadmalatha/riscv-gnu-toolchain/gcc/configure --target=riscv64-unknown-elf --prefix=/opt/riscv --disable-shared --disable-threads --enable-languages=c c++ --with-pkgversion= --with-system-zlib --enable-tls --with-newlib --with-sysroot=/opt/riscv/riscv64-unknown-elf --with-native-system-header-dir=/include --disable-libmudflap --disable-libssp --disable-libquadmath --disable-libgomp --disable-nls --disable-tm-clone-registry --src=/local/gpadmalatha/riscv-gnu-toolchain/gcc --enable-multilib --with-abi=lp64d --with-arch=rv64imafdc --with-tune=rocket --with-isa-spec=2.2 'CFLAGS_FOR_TARGET=-Os   -mcmodel=medlow' 'CXXFLAGS_FOR_TARGET=-Os   -mcmodel=medlow']
+        ignore line: [Thread model: single]
+        ignore line: [Supported LTO compression algorithms: zlib zstd]
+        ignore line: [gcc version 12.2.0 () ]
+        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imac' '-mabi=ilp32' '-v' '-o' 'CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=rocket' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_d4f0b.dir/']
+        ignore line: [ /opt/riscv/libexec/gcc/riscv64-unknown-elf/12.2.0/cc1 -quiet -v -imultilib rv32imac/ilp32 /usr/local/share/cmake-3.31/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_d4f0b.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -march=rv32imac -mabi=ilp32 -mtune=rocket -misa-spec=2.2 -march=rv32imac -version -o /tmp/ccHGb6uf.s]
+        ignore line: [GNU C17 () version 12.2.0 (riscv64-unknown-elf)]
+        ignore line: [	compiled by GNU C version 9.4.0  GMP version 6.2.0  MPFR version 4.0.2  MPC version 1.1.0  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [ignoring nonexistent directory "/opt/riscv/riscv64-unknown-elf/usr/local/include"]
+        ignore line: [ignoring duplicate directory "/opt/riscv/riscv64-unknown-elf/include"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include]
+        ignore line: [ /opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/include-fixed]
+        ignore line: [ /opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/include]
+        ignore line: [End of search list.]
+        ignore line: [GNU C17 () version 12.2.0 (riscv64-unknown-elf)]
+        ignore line: [	compiled by GNU C version 9.4.0  GMP version 6.2.0  MPFR version 4.0.2  MPC version 1.1.0  isl version none]
+        ignore line: [GGC heuristics: --param ggc-min-expand=100 --param ggc-min-heapsize=131072]
+        ignore line: [Compiler executable checksum: 86c45f6b9e7750ad4795de034b189706]
+        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imac' '-mabi=ilp32' '-v' '-o' 'CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=rocket' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_d4f0b.dir/']
+        ignore line: [ /opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/bin/as -v --traditional-format -march=rv32imac -march=rv32imac -mabi=ilp32 -misa-spec=2.2 -o CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj /tmp/ccHGb6uf.s]
+        ignore line: [GNU assembler version 2.39 (riscv64-unknown-elf) using BFD version (GNU Binutils) 2.39]
+        ignore line: [COMPILER_PATH=/opt/riscv/libexec/gcc/riscv64-unknown-elf/12.2.0/:/opt/riscv/libexec/gcc/riscv64-unknown-elf/12.2.0/:/opt/riscv/libexec/gcc/riscv64-unknown-elf/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/:/opt/riscv/lib/gcc/riscv64-unknown-elf/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/bin/]
+        ignore line: [LIBRARY_PATH=/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/rv32imac/ilp32/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/lib/rv32imac/ilp32/:/opt/riscv/riscv64-unknown-elf/lib/rv32imac/ilp32/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/:/opt/riscv/lib/gcc/riscv64-unknown-elf/12.2.0/../../../../riscv64-unknown-elf/lib/:/opt/riscv/riscv64-unknown-elf/lib/]
+        ignore line: [COLLECT_GCC_OPTIONS='-march=rv32imac' '-mabi=ilp32' '-v' '-o' 'CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj' '-c' '-mtune=rocket' '-misa-spec=2.2' '-march=rv32imac' '-dumpdir' 'CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.']
+        ignore line: [Linking C static library libcmTC_d4f0b.a]
+        ignore line: [/usr/local/bin/cmake -P CMakeFiles/cmTC_d4f0b.dir/cmake_clean_target.cmake]
+        ignore line: [/usr/local/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d4f0b.dir/link.txt --verbose=1]
+        ignore line: [/opt/riscv/bin/riscv64-unknown-elf-ar qc libcmTC_d4f0b.a CMakeFiles/cmTC_d4f0b.dir/CMakeCCompilerABI.c.obj]
+        ignore line: [/opt/riscv/bin/riscv64-unknown-elf-ranlib libcmTC_d4f0b.a]
+        ignore line: [make[1]: Leaving directory '/local/bmownish/personel/c4-lab/riscv-trace-fw/build/CMakeFiles/CMakeScratch/TryCompile-nKK9ux']
+        ignore line: []
+        ignore line: []
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+...
